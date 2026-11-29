@@ -94,10 +94,6 @@ def main():
     seventeen_tuit_two = seventeen_cost["twoyr_tuit"]
     ten_tuit_four = ten_cost["fouryr_tuit"]
     seventeen_tuit_four = seventeen_cost["fouryr_tuit"]
-    print("ten_tuit_two ", ten_tuit_two)
-    print("seventeen_tuit_two ", seventeen_tuit_two)
-    print("ten_tuit_four ", ten_tuit_four)
-    print("seventeen_tuit_four ", seventeen_tuit_four)
     ten_tuit_dict_two = college_cost_infla(ten_tuit_two, 2010)
     seventeen_tuit_dict_two = college_cost_infla(seventeen_tuit_two, 2017)
     ten_tuit_dict_4 = college_cost_infla(ten_tuit_four, 2010)
@@ -110,6 +106,16 @@ def main():
     dif_05_17_tuit4 = 100 * ((seventeen_tuit_dict_4[2017] - seventeen_tuit_dict_4[2005])/ (seventeen_tuit_dict_4[2005]))
 
     # for other
+    ave_cost_ten_two = ten_cost["mean2"]
+    ave_cost_seventeen_two = seventeen_cost["mean2"]
+    ave_cost_ten_four = ten_cost["mean4"]
+    ave_cost_seventeen_four = seventeen_cost["mean4"]
+    # putting it with inflation
+    infla_ten_two = college_cost_infla(ave_cost_ten_two, 2010)
+    infla_seventeen_two = college_cost_infla(ave_cost_seventeen_two, 2017)
+    infla_ten_four = college_cost_infla(ave_cost_ten_four, 2010)
+    infla_seventeen_four = college_cost_infla(ave_cost_seventeen_four, 2017)
+    
     ten_other_two = ten_cost["twoyr_other"]
     seventeen_other_two = seventeen_cost["twoyr_other"]
     ten_other_four = ten_cost["fouryr_other"]
@@ -118,12 +124,13 @@ def main():
     seventeen_other_dict_two = college_cost_infla(seventeen_other_two, 2017)
     ten_other_dict_4 = college_cost_infla(ten_other_four, 2010)
     seventeen_other_dict_4 = college_cost_infla(seventeen_other_four, 2017)
-    dif_05_10_other2 = 100 * ((ten_other_dict_two[2010] - ten_other_dict_two[2005])/ ((ten_other_dict_two[2005])))
-    dif_10_17_other2 = 100 * ((ten_other_dict_two[2017] - ten_other_dict_two[2010])/ (ten_other_dict_two[2010]))
-    dif_05_17_other2 = 100 * ((seventeen_other_dict_two[2017] - seventeen_other_dict_two[2005])/ (seventeen_other_dict_two[2005]))
-    dif_05_10_other4 = 100 * ((ten_other_dict_4[2010] - ten_other_dict_4[2005])/ (ten_other_dict_4[2005]))
-    dif_10_17_other4 = 100 * ((ten_other_dict_4[2017] - ten_other_dict_4[2010])/ (ten_other_dict_4[2010]))
-    dif_05_17_other4 = 100 * ((seventeen_other_dict_4[2017] - seventeen_other_dict_4[2005])/ (seventeen_other_dict_4[2005]))
+    
+    dif_05_10_ave2 = 100 * ((infla_ten_two[2010] - infla_ten_two[2005])/ ((infla_ten_two[2005])))
+    dif_10_17_ave2 = 100 * ((infla_ten_two[2017] - infla_ten_two[2010])/ (infla_ten_two[2010]))
+    dif_05_17_ave2 = 100 * ((infla_seventeen_two[2017] - infla_seventeen_two[2005])/ (infla_seventeen_two[2005]))
+    dif_05_10_ave4 = 100 * ((infla_ten_four[2010] - infla_ten_four[2005])/ (infla_ten_four[2005]))
+    dif_10_17_ave4 = 100 * ((infla_ten_four[2017] - infla_ten_four[2010])/ (infla_ten_four[2010]))
+    dif_05_17_ave4 = 100 * ((infla_seventeen_four[2017] - infla_seventeen_four[2005])/ (infla_seventeen_four[2005]))
 
     # we will also be having a third bar for each two year chunk for the inflation amounts 
     dif_influ_05_10 = 10.44
@@ -133,15 +140,15 @@ def main():
     # then going to make a big dictionary for two year results
     two_yr_results = {"2005-2010":{
       "Tuit": dif_05_10_tuit2,
-      "Other": dif_05_10_other2,
+      "Total": dif_05_10_ave2,
       "Infla": dif_influ_05_10},
                       "2005-2017": {
       "Tuit": dif_05_17_tuit2,
-      "Other": dif_05_17_other2,
+      "Total": dif_05_17_ave2,
       "Infla": dif_influ_05_17},
                       "2010-2017": {
       "Tuit": dif_10_17_tuit2,
-      "Other": dif_10_17_other2,
+      "Total": dif_10_17_ave2,
       "Infla": dif_influ_10_17}}
 
     fig, ax = plt.subplots(1, figsize=(10,5))
@@ -155,15 +162,15 @@ def main():
 
     four_yr_results =  {"2005-2010":{
       "Tuit": dif_05_10_tuit4,
-      "Other": dif_05_10_other4,
+      "Total": dif_05_10_ave4,
       "Infla": dif_influ_05_10},
                       "2005-2017": {
       "Tuit": dif_05_17_tuit4,
-      "Other": dif_05_17_other4,
+      "Total": dif_05_17_ave4,
       "Infla": dif_influ_05_17},
                       "2010-2017": {
       "Tuit": dif_10_17_tuit4,
-      "Other": dif_10_17_other4,
+      "Total": dif_10_17_ave4,
       "Infla": dif_influ_10_17}}
 
     fig, ax = plt.subplots(1, figsize=(10, 5))
