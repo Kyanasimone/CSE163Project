@@ -94,6 +94,10 @@ def main():
     seventeen_tuit_two = seventeen_cost["twoyr_tuit"]
     ten_tuit_four = ten_cost["fouryr_tuit"]
     seventeen_tuit_four = seventeen_cost["fouryr_tuit"]
+    print("ten_tuit_two ", ten_tuit_two)
+    print("seventeen_tuit_two ", seventeen_tuit_two)
+    print("ten_tuit_four ", ten_tuit_four)
+    print("seventeen_tuit_four ", seventeen_tuit_four)
     ten_tuit_dict_two = college_cost_infla(ten_tuit_two, 2010)
     seventeen_tuit_dict_two = college_cost_infla(seventeen_tuit_two, 2017)
     ten_tuit_dict_4 = college_cost_infla(ten_tuit_four, 2010)
