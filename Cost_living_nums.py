@@ -142,22 +142,6 @@ def main():
     dif_influ_10_17 = 12.41
     dif_influ_05_17 = 20.32
 
-    # for results validity stuff
-    # two-year
-    dif_2yr_5_10 = difference_cost(dif_05_10_ave2, dif_influ_05_10)
-    dif_2yr_5_17 = difference_cost(dif_05_17_ave2, dif_influ_05_17)
-    dif_2yr_10_17 = difference_cost(dif_10_17_ave2, dif_influ_10_17)
-    # four yr
-    dif_4yr_5_10 = difference_cost(dif_05_10_ave4, dif_influ_05_10)
-    dif_4yr_5_17 = difference_cost(dif_05_17_ave4, dif_influ_05_17)
-    dif_4yr_10_17 = difference_cost(dif_10_17_ave4, dif_influ_10_17)
-    print("For results validity for two years: 2005 to 2010",
-         dif_2yr_5_10, ", 2005 to 2017", dif_2yr_5_17,
-         ", and 2010 to 2017", dif_2yr_10_17)
-    print("For results validity for four years: 2005 to 2010",
-         dif_4yr_5_10, ", 2005 to 2017", dif_4yr_5_17,
-         ", and 2010 to 2017", dif_4yr_10_17)
-
     # then going to make a big dictionary for two year results
     two_yr_results = {"2005-2010":{
       "Tuit": dif_05_10_tuit2,
