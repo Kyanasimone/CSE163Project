@@ -143,18 +143,18 @@ def main():
     dif_influ_05_17 = 20.32
 
     # then going to make a big dictionary for two year results
-    two_yr_results = {"2005-2010":{
-      "Tuit": dif_05_10_tuit2,
-      "Total": dif_05_10_ave2,
-      "Infla": dif_influ_05_10},
-                      "2005-2017": {
-      "Tuit": dif_05_17_tuit2,
-      "Total": dif_05_17_ave2,
-      "Infla": dif_influ_05_17},
-                      "2010-2017": {
-      "Tuit": dif_10_17_tuit2,
-      "Total": dif_10_17_ave2,
-      "Infla": dif_influ_10_17}}
+    two_yr_results = {"Tuition": {
+        "2005-2010": dif_05_10_tuit2,
+        "2005-2017": dif_05_17_tuit2,
+        "2010-2017": dif_10_17_tuit2},
+    "Total": {
+        "2005-2010": dif_05_10_ave2,
+        "2005-2017": dif_05_17_ave2,
+        "2010-2017": dif_10_17_ave2},
+    "Inflation": {
+        "2005-2010": dif_influ_05_10,
+        "2005-2017": dif_influ_05_17,
+        "2010-2017": dif_influ_10_17}}
 
     fig, ax = plt.subplots(1, figsize=(10,5))
     pd.DataFrame(two_yr_results).plot(kind="bar", ax=ax)
@@ -165,18 +165,18 @@ def main():
     plt.legend()
     plt.savefig('TwoYrPercentDif.png')
 
-    four_yr_results =  {"2005-2010":{
-      "Tuit": dif_05_10_tuit4,
-      "Total": dif_05_10_ave4,
-      "Infla": dif_influ_05_10},
-                      "2005-2017": {
-      "Tuit": dif_05_17_tuit4,
-      "Total": dif_05_17_ave4,
-      "Infla": dif_influ_05_17},
-                      "2010-2017": {
-      "Tuit": dif_10_17_tuit4,
-      "Total": dif_10_17_ave4,
-      "Infla": dif_influ_10_17}}
+    four_yr_results = {"Tuition": {
+        "2005-2010": dif_05_10_tuit4,
+        "2005-2017": dif_05_17_tuit4,
+        "2010-2017": dif_10_17_tuit4},
+    "Total": {
+        "2005-2010": dif_05_10_ave4,
+        "2005-2017": dif_05_17_ave4,
+        "2010-2017": dif_10_17_ave4},
+    "Inflation": {
+        "2005-2010": dif_influ_05_10,
+        "2005-2017": dif_influ_05_17,
+        "2010-2017": dif_influ_10_17}}
 
     fig, ax = plt.subplots(1, figsize=(10, 5))
     pd.DataFrame(four_yr_results).plot(kind="bar", ax=ax)
