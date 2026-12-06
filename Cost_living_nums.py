@@ -92,8 +92,8 @@ def difference_cost(col_per, infla_per):
 
 
 def main():
-    twentyten_csv = pd.read_csv("yrs2010-11.csv", header=[0,1])
-    twentyseventeen_csv = pd.read_csv("yrs2017-18.csv", header=[0,1])
+    twentyten_csv = pd.read_csv("yrs2010-11.csv", header=[0, 1])
+    twentyseventeen_csv = pd.read_csv("yrs2017-18.csv", header=[0, 1])
     ten_cost = yr_cost_ten(twentyten_csv)
     seventeen_cost = yr_cost_seventeen(twentyseventeen_csv)
     ten_tuit_two = ten_cost["twoyr_tuit"]
