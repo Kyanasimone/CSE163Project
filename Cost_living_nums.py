@@ -59,25 +59,26 @@ def yr_cost_ten(datafile: pd.Series) -> pd.Series:
 
 # visualisations
 def college_cost_infla(cost: int, yr: int):
-  # We can use this for both graphs
-  # it will return a dictionary with the years compared costs
+  """ We can use this for both graphs
+    it will return a dictionary with the years compared costs"""
   yr_infla = {}
   if yr == 2010:
-    # remember the dollars for the 2010 were given for in 2013 dollars
-    # There was a price increase of 5.22% from 2013 to 2017
+    """remember the dollars for the 2010 were given for in 2013 dollars
+        There was a price increase of 5.22% from 2013 to 2017"""
     cost2010_17 = cost * 1.0522
     yr_infla[2017] = int(cost2010_17)
-    # The price increase was -16.16% also know as price decrease
-    # from 2013 to 2005
+    """The price increase was -16.16% also know as price decrease
+        from 2013 to 2005"""
     cost2005 = cost * 0.8384
     yr_infla[2005] = int(cost2005)
-    # from 2013 to 2010 it was a decrease of 6.40%
+    """from 2013 to 2010 it was a decrease of 6.40%"""
     yr_infla[2010] = cost * 0.936
   if yr == 2017:
-    # price change from 2017 to 2010 is decrease of 12.41% 
+    """price change from 2017 to 2010 is decrease of 12.41%""" 
     cost2017_2010 = cost * 0.8759
     yr_infla[2010] = int(cost2017_2010)
-    # The price increase was -20.32% also know as price decrease from 2017 to 2005
+    """The price increase was -20.32% also know as price decrease
+        from 2017 to 2005"""
     cost2005 = cost * 0.7968
     yr_infla[2005] = int(cost2005)
     yr_infla[2017] = cost
