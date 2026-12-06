@@ -212,7 +212,7 @@ def main():
                               infla_seventeen_four[2010], 2017:
                               infla_seventeen_four[2017]}
   
-    fig, ax = plt.subplots(1, figsize=(10,5))
+    fig, ax = plt.subplots(1, figsize=(10, 5))
     # then this is for all the axes
     ave_ten_two_x = list(dic_ave_ten_two.keys())
     ave_ten_two_y = list(dic_ave_ten_two.values())
