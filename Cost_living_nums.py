@@ -21,7 +21,6 @@ def yr_cost_seventeen(datafile: pd.Series) -> pd.Series:
   # so just saying specific rows
   cost = {}
   twoyr_live_flt = datafile.iloc[11:14, 1:].astype(float)
-  two_yr_live_desc = twoyr_live_flt.describe()
   cost["mean2"] = twoyr_live_flt.mean().mean()
   twoyr_tuit = datafile.iloc[14, 1:].astype(float)
   cost["twoyr_tuit"] = twoyr_tuit.mean()
@@ -42,7 +41,6 @@ def yr_cost_ten(datafile: pd.Series) -> pd.Series:
   cost = {}
   cost_columns = datafile.columns[1:]
   twoyr_live_flt = datafile.loc[22:24, cost_columns]
-  two_yr_live_desc = twoyr_live_flt.describe()
   cost["mean2"] = two_yr_live_desc.loc["mean"].mean()
   twoyr_tuit = datafile.loc[27, cost_columns].astype(float)
   cost["twoyr_tuit"] = twoyr_tuit.mean()
