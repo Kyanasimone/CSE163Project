@@ -15,3 +15,38 @@ Run Cost_living_nums.py
 
 
 
+## Research Question 2: Undergraduate Employment Trends
+
+### Required Libraries
+- pandas
+- matplotlib
+- math (built into Python)
+
+### Files
+- tabn503.40.csv: Undergraduate employment dataset.
+- employment_analysis_clean.py: Cleans and analyzes
+  employment data and generates graphs.
+- test_employment_analysis.py: Tests the functions
+  and calculations.
+- employment_rates.png: Employment rates graph.
+- working_hours.png: Weekly working hours graph.
+
+### Reproducing Results
+
+Make sure all files are in the same directory.
+
+Install pandas and matplotlib if needed:
+
+    pip install pandas matplotlib
+
+To reproduce the results for Research Question 2:
+
+    python employment_analysis_clean.py
+
+To run the tests:
+
+    python test_employment_analysis.py
+
+The program generates two graphs and displays
+descriptive statistics, statistical test results,
+and changes in employment and working hours.
