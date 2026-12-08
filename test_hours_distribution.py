@@ -1,5 +1,5 @@
 """
-CSE 163 Final Project - Part 2 (EDA)
+CSE 163 Final Project - Part 3
 This is a unit tests for RQ3 data processing and cleaning functions.
 """
 
