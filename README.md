@@ -50,3 +50,19 @@ To run the tests:
 The program generates two graphs and displays
 descriptive statistics, statistical test results,
 and changes in employment and working hours.
+
+
+## Research Question 2: Undergraduate Employment Trends
+### Files
+- hours_distribution.csv: Undergraduate employment dataset by enrollment status and weekly hours worked.
+- hours_distribution.py: Cleans and normalizes employment data, prints summary statistics, and generates graphs.
+- test_hours_distribution.py: Tests data extraction and working-hour normalization calculations.
+- rq3_employment_rate.png: Grouped bar chart of full-time vs. part-time employment rates.
+- rq3_hours_distribution.png: Stacked bar chart of weekly working-hour distributions by cohort.
+
+### Reproducing Results
+1. Ensure hours_distribution.csv is in the same directory as hours_distribution.py.
+2. Install required libraries (pandas, matplotlib) if not already installed.
+3. Run python hours_distribution.py from the terminal to print the quantitative summary statistics and generate rq3_employment_rate.png and rq3_hours_distribution.png.
+4. Run python test_hours_distribution.py to verify data extraction and normalization calculations.
+
