@@ -52,7 +52,7 @@ descriptive statistics, statistical test results,
 and changes in employment and working hours.
 
 
-## Research Question 2: Undergraduate Employment Trends
+## Research Question 3: Full-time vs. Part-time students employment status
 ### Files
 - hours_distribution.csv: Undergraduate employment dataset by enrollment status and weekly hours worked.
 - hours_distribution.py: Cleans and normalizes employment data, prints summary statistics, and generates graphs.
