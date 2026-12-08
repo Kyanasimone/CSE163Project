@@ -1,5 +1,5 @@
 """
-CSE 163: Final Project Part 2 (EDA) - RQ3 Analysis
+CSE 163: Final Project Part 3 - RQ3 Analysis
 Module for processing student employment distributions by enrollment status.
 """
 
